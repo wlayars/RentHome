@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Admin\AdminDashboardForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\AuthForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Bookings\BookingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Bookings\MyBookingsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Catalog\CatalogForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Catalog\PropertyDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Gallery\PhotoViewerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Gallery\PropertyGalleryManagerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Landlord\FinanceDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Landlord\LandlordDashboardForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Landlord\PropertyAvailabilityCalendarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Landlord\PropertyEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Messages\MessagingForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Notifications\NotificationsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Profile\ProfileForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\Reviews\ReviewsForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

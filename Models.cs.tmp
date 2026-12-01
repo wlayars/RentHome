@@ -1,0 +1,28 @@
+namespace RentHome.Models;
+
+public sealed class PropertyListing
+{
+    public int PropertyId { get; init; }
+    public int OwnerId { get; init; }
+    public string OwnerName { get; init; } = "";
+    public string City { get; init; } = "";
+    public string Title { get; init; } = "";
+    public string Description { get; init; } = "";
+    public string Address { get; init; } = "";
+    public decimal PricePerNight { get; init; }
+    public int Rooms { get; init; }
+    public int Guests { get; init; }
+    public string? MainPhotoPath { get; init; }
+    public string ModerationStatus { get; init; } = "Approved";
+    public IReadOnlyList<string> Amenities { get; init; } = Array.Empty<string>();
+}
+
+public sealed class PropertyCatalogFilter
+{
+    public string? SearchText { get; init; }
+    public string? City { get; init; }
+    public decimal? MinPrice { get; init; }
+    public decimal? MaxPrice { get; init; }
+    public int? Rooms { get; init; }
+    public string SortBy { get; init; } = "newest";
+}
